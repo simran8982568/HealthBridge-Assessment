@@ -1,0 +1,14 @@
+[
+  {
+    "id": "u1",
+    "email": "test@healthbridge.com",
+    "password": "test123",
+    "name": "Test User"
+  },
+  {
+    "id": "u2",
+    "email": "admin@healthbridge.com",
+    "password": "admin123",
+    "name": "Admin User"
+  }
+]
